@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Build / OS
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Arduino generated firmware
+firmware/template/generated/
+
+# Logs
+*.log
