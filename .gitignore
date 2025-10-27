@@ -26,5 +26,8 @@ build/
 # Arduino generated firmware
 firmware/template/generated/
 
+# Legacy Verilog artifacts (we're returning to pure LED blink project)
+logic_gen/
+
 # Logs
 *.log

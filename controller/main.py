@@ -275,7 +275,8 @@ def main():
                         "sample_count": int(metrics.get("sample_count", 0)),
                         "error": error
                     }
-                    elastic.log_metrics(gen + 1, doc)
+                    if elastic:
+                        elastic.log_metrics(gen + 1, doc)
                 else:
                     print("  Error collecting metrics for candidate")
             finally:

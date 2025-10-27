@@ -1,7 +1,6 @@
 import random
 import math
 from typing import Optional
-from ai_model import AIModelManager
 
 class EvolutionOptimizer:
     """Evolutionary optimizer for blink parameters with AI assistance.
@@ -19,12 +18,8 @@ class EvolutionOptimizer:
         self.population_size = 5  # Reduced from 8 to 5 flashes per generation
         self.elite_fraction = 0.25
         
-        # Initialize AI model (will be None if API key not available)
-        try:
-            self.ai_model = AIModelManager()
-        except ValueError:
-            print("Warning: No OpenAI API key found, running without AI assistance")
-            self.ai_model = None
+        # Running without AI assistance (pure evolutionary optimizer)
+        self.ai_model = None
 
     def _random_candidate(self):
         return {
